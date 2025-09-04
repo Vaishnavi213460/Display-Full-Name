@@ -30,12 +30,13 @@ function NameForm() {
                     <div>
                         <button type="submit">Submit</button>
                     </div>
-                    {fullName && (
-                        <p>Full Name: {fullName}</p>
-                    )}
                     
 
                 </form>
+                
+                {fullName && (
+                        <p>Full Name: {fullName}</p>
+                )}
             </div>
 
         </>
